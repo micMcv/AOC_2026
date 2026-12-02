@@ -11,4 +11,4 @@ print(6*(len(data) -5) + 25)
 
 # OBVIOUSLY CAN BE FURTHER SIMPLYFIED
 
-print(6 * len(data) + 5)
+print(6 * len(data) - 5)
