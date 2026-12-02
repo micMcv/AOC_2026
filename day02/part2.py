@@ -8,3 +8,7 @@ data =  load_input_from_aoc_website(year = 2026 , day = 2).replace("\n", "")
 # 6*(cnt['r'] + cnt['v'] - 1 + cnt['b'] -1 + cnt['g'] -1 + cnt['y'] -1 + cnt['o']) + 25)
 
 print(6*(len(data) -5) + 25)
+
+# OBVIOUSLY CAN BE FURTHER SIMPLYFIED
+
+print(6 * len(data) + 5)
