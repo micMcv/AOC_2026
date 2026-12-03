@@ -19,15 +19,13 @@ while corners:
 
     corner = corners.popleft()
     s.remove(corner)
-    y0 = corner[0]
-    x0 = corner[1]
+    y0, x0 = corner
 
     for c in corners:
 
-        y1 = c[0]
-        x1 = c[1]
-        dy = y0 - c[0]
-        dx = x0 - c[1]
+        y1,x1 = c
+        dy = y0 - y1
+        dx = x0 - x1
 
         if (y0+dx,x0-dy) in s and (y1+dx, x1-dy) in s:
             cnt +=1
